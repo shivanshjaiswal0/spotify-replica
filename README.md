@@ -15,9 +15,6 @@
 
 </div>
 
-> [!NOTE]
-> An educational project based on [CodeWithHarry’s Sigma Web Development Course](https://github.com/CodeWithHarry/Sigma-Web-Dev-Course) (Video 84). Not affiliated with or endorsed by Spotify.
-
 <!-- Add a screenshot: save it as screenshot.png, then remove these comment markers
 <div align="center"><img src="screenshot.png" alt="App screenshot" width="90%"></div>
 -->
@@ -78,12 +75,3 @@ Create a folder in `songs/` containing your `.mp3` files, a `cover.jpg` and an `
     "description": "Short description"
 }
 ```
-
-## ⚠️ Limitations
-
-- It does not work as is on static hosts such as GitHub Pages, which do not provide directory listings.
-- Search, Sign up and Log in are visual only.
-
-## 🙏 Acknowledgements
-
-Based on the tutorial by [CodeWithHarry](https://github.com/CodeWithHarry).
