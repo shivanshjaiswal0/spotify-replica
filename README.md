@@ -1,23 +1,44 @@
-# Spotify Web Player Clone
+<div align="center">
 
-A Spotify-inspired music player built with plain HTML, CSS and JavaScript. It was made as a learning project by following Project 2 (Video 84) of [CodeWithHarry’s Sigma Web Development Course](https://github.com/CodeWithHarry/Sigma-Web-Dev-Course).
+<img src="banner.svg" alt="Spotify-inspired web music player" width="100%">
 
-> This is an educational project. It is not affiliated with or endorsed by Spotify.
+# 🎧 Spotify Web Player Clone
 
-## Features
+**Your playlists, built from scratch with no frameworks.**
 
-- Album cards generated from the folders inside `songs/`
-- Song list for the selected album
-- Play, pause, previous and next controls
-- Clickable seek bar with current time and duration
-- Volume slider and mute button
-- Responsive layout with a slide-in sidebar on smaller screens
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Responsive](https://img.shields.io/badge/Responsive-1fdf64?style=for-the-badge)
 
-## Tech stack
+[Features](#-features) • [Getting started](#-getting-started) • [Add an album](#-adding-an-album) • [Structure](#-project-structure)
+
+</div>
+
+> [!NOTE]
+> An educational project based on [CodeWithHarry’s Sigma Web Development Course](https://github.com/CodeWithHarry/Sigma-Web-Dev-Course) (Video 84). Not affiliated with or endorsed by Spotify.
+
+<!-- Add a screenshot: save it as screenshot.png, then remove these comment markers
+<div align="center"><img src="screenshot.png" alt="App screenshot" width="90%"></div>
+-->
+
+---
+
+## ✨ Features
+
+| | Feature | Description |
+|---|---|---|
+| 💿 | **Album cards** | Generated from the folders in `songs/` |
+| ▶️ | **Playback controls** | Play, pause, previous and next |
+| ⏱️ | **Seek bar** | Click to jump, with live time display |
+| 🔊 | **Volume** | Slider and mute button |
+| 📱 | **Responsive** | Slide-in sidebar on smaller screens |
+
+## 🛠️ Tech stack
 
 HTML5, CSS3 and vanilla JavaScript (Fetch API and the `Audio` object). No frameworks or build step.
 
-## Project structure
+## 📁 Project structure
 
 ```
 ├── index.html
@@ -35,7 +56,7 @@ HTML5, CSS3 and vanilla JavaScript (Fetch API and the `Audio` object). No framew
         └── *.mp3     # Add your own files
 ```
 
-## Getting started
+## 🚀 Getting started
 
 1. Clone the repository:
    ```bash
@@ -47,7 +68,7 @@ HTML5, CSS3 and vanilla JavaScript (Fetch API and the `Audio` object). No framew
 
 Opening `index.html` directly will not work. The script reads the server’s directory listing to find albums and songs, and expects the project to be at the server root.
 
-## Adding an album
+## ➕ Adding an album
 
 Create a folder in `songs/` containing your `.mp3` files, a `cover.jpg` and an `info.json`:
 
@@ -58,11 +79,11 @@ Create a folder in `songs/` containing your `.mp3` files, a `cover.jpg` and an `
 }
 ```
 
-## Limitations
+## ⚠️ Limitations
 
 - It does not work as is on static hosts such as GitHub Pages, which do not provide directory listings.
 - Search, Sign up and Log in are visual only.
 
-## Acknowledgements
+## 🙏 Acknowledgements
 
 Based on the tutorial by [CodeWithHarry](https://github.com/CodeWithHarry).
